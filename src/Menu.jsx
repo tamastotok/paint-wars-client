@@ -71,10 +71,7 @@ function Menu({
       {user.guest ? (
         <div className="panel stats">
           <h3>Statisztika</h3>
-          <p className="hint">
-            Vendégként játszol, ezért az eredményeid nem mentődnek. Lépj be, ha
-            szeretnéd látni a statisztikádat!
-          </p>
+          <p className="hint">Lépj be, a statisztikád eléréséhez!</p>
         </div>
       ) : (
         <Stats username={user.username} />

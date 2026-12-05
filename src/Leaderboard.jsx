@@ -16,7 +16,9 @@ function Leaderboard({ currentUsername, onBack }) {
 
   return (
     <div className="panel wide">
-      <h2>🏆 Ranglista</h2>
+      <h2>
+        <span className="emoji">🏆</span> Ranglista
+      </h2>
 
       {error && <p className="info">{error}</p>}
       {!error && !rows && <div className="spinner" />}

@@ -119,7 +119,8 @@ function Game({ matchInfo }) {
             <span style={{ color: message.color, fontWeight: 'bold' }}>
               {message.name}
             </span>{' '}
-            felvette: {POWERUPS[message.type].icon}{' '}
+            felvette:{' '}
+            <span className="emoji">{POWERUPS[message.type].icon}</span>{' '}
             {POWERUPS[message.type].name}
           </div>
         )}
@@ -153,10 +154,9 @@ function PlayerCard({ player, isMe, right }) {
       style={{ borderColor: player.color }}
     >
       <BrushIcon color={player.color} size={44} />
-      <div>
+      <div className="player-container">
         <div className="player-name">
-          {player.name}{' '}
-          {player.guest && <span className="guest-tag">vendég</span>}{' '}
+          <span className="short-name">{player.name}</span>{' '}
           {isMe && <span className="me">(te)</span>}
         </div>
         <div className="player-percent" style={{ color: player.color }}>

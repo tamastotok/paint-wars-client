@@ -144,7 +144,9 @@ function App() {
 
   return (
     <div className="app">
-      <h1 className="title">🎨 Festő párbaj</h1>
+      <h1 className="title">
+        <span className="emoji">🎨</span> Festő párbaj
+      </h1>
 
       {screen === 'loading' && (
         <div className="panel">

@@ -34,7 +34,7 @@ function Login({ onLoggedIn, onGuest, message }) {
       setError(
         err.status
           ? err.message
-          : err.message + ' Vendégként ettől még játszhatsz.',
+          : err.message + ' A játék elérhető vendégként.',
       );
     } finally {
       setBusy(false);
@@ -60,12 +60,7 @@ function Login({ onLoggedIn, onGuest, message }) {
       <h2>{title}</h2>
 
       {message && <p className="info">{message}</p>}
-      {isGuest && (
-        <p className="hint">
-          Vendégként is játszhatsz, de az eredményeid nem kerülnek a
-          statisztikába.
-        </p>
-      )}
+      {isGuest && <p className="hint">*statisztika nélkül</p>}
 
       <label className="label">{isGuest ? 'Neved' : 'Felhasználónév'}</label>
       <input
